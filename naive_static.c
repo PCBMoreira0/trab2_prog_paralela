@@ -49,7 +49,7 @@ int main(int argc, char *argv[])
 
     total += 1;
     t_fim = omp_get_wtime();
-    printf("DYNAMIC:\n");
+    printf("STATIC:\n");
     printf("Quant. de primos entre 1 e %ld: %ld \n", n, total);
     printf("Tempo de execução: %f \n", t_fim - t_inicio);
     return (0);
